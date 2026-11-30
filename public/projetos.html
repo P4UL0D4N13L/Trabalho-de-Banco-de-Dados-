@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Cadastro de projetos</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <a class="voltar" href="index.html">← Voltar ao início</a>
+
+    <h1>Cadastro de projetos</h1>
+
+    <p>
+      Preencha os dados do projeto.
+    </p>
+
+    <form id="formularioProjeto">
+      <label for="titulo">Título do projeto *</label>
+      <input type="text" id="titulo" name="titulo" required>
+
+      <label for="descricao">Descrição *</label>
+      <textarea
+        id="descricao"
+        name="descricao"
+        rows="4"
+        required
+      ></textarea>
+
+      <label for="inicio">Data de início *</label>
+      <input type="date" id="inicio" name="inicio" required>
+
+      <label for="termino">Data de término</label>
+      <input type="date" id="termino" name="termino">
+
+      <label for="area">Área de conhecimento *</label>
+      <input type="text" id="area" name="area" required>
+
+      <label for="status">Status *</label>
+      <select id="status" name="status" required disabled>
+        <option value="ATIVO">Ativo</option>
+        <option value="CONCLUIDO">Concluído</option>
+        <option value="CANCELADO">Cancelado</option>
+      </select>
+      <p>Novos projetos começam como Ativo. Altere o status pela consulta.</p>
+
+      <label for="coordenador">Coordenador docente *</label>
+      <select id="coordenador" name="coordenador" required>
+        <option value="">Selecione um docente</option>
+      </select>
+
+      <label for="equipe">Participantes da equipe</label>
+      <p id="ajudaEquipe">
+        No Windows, segure Ctrl para selecionar mais de uma pessoa.
+        A equipe pode ficar vazia neste cadastro.
+      </p>
+
+      <select
+        id="equipe"
+        name="equipe"
+        multiple
+        size="3"
+        aria-describedby="ajudaEquipe"
+      >
+      </select>
+
+      <p>* Campos obrigatórios.</p>
+
+      <button type="submit" disabled>Salvar cadastro</button>
+    </form>
+    <p><a class="voltar" href="consultas.html?tipo=projetos">Consultar e gerenciar registros</a></p>
+
+    <p id="mensagem" class="mensagem" role="status"></p>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "sigpesq",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SIGPesq - Sistema de Gerenciamento de Projetos Universitários",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "test:mysql": "node scripts/teste-mysql.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  }
+}

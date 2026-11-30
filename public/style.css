@@ -1,0 +1,132 @@
+/* Aparência geral */
+body {
+  font-family: Arial, sans-serif;
+  background: #173350;
+  color: #243b53;
+  margin: 0;
+  padding: 24px;
+}
+
+/* Painel central */
+main {
+  max-width: 650px;
+  margin: 30px auto;
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.5;
+}
+
+/* Campos dos formulários */
+label {
+  display: block;
+  margin-top: 16px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input, select, textarea, button {
+  width: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+  border-radius: 6px;
+  border: 1px solid #aab7c4;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Botões dos formulários */
+button {
+  margin-top: 24px;
+  background: #173350;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1246ab;
+}
+
+/* Menu da página inicial */
+.menu {
+  display: grid;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.card {
+  display: block;
+  padding: 20px;
+  background: #173350;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.card:hover {
+  background: #1246ab;
+}
+
+.card strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+/* Link para voltar à página inicial */
+.voltar {
+  display: inline-block;
+  padding: 14px;
+  background: #173350;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.voltar:hover {
+  background: #1246ab;
+}
+
+/* Mensagens de cadastro */
+.mensagem {
+  color: #176337;
+}
+
+/* Destaque para navegação pelo teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #e99a00;
+  outline-offset: 3px;
+}
+.mensagem.erro { color: #a32121; }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* Consulta de registros */
+.painel-consulta { max-width: 850px; }
+.painel-consulta h1 { margin-top: 20px; }
+.registro { border: 1px solid #aab7c4; border-radius: 8px; padding: 18px; margin-top: 16px; overflow-wrap: anywhere; }
+.registro h2 { font-size: 20px; margin: 0 0 14px; }
+.registro dl { display: grid; grid-template-columns: minmax(100px, 1fr) 2fr; gap: 8px 16px; margin: 0; }
+.registro dt { font-weight: bold; }
+.registro dd { margin: 0; white-space: pre-wrap; }
+button.excluir { background: #a32121; }
+button.excluir:hover { background: #821818; }
+@media (max-width: 480px) { .registro dl { grid-template-columns: 1fr; gap: 4px; } .registro dd { margin-bottom: 8px; } }
+
+.acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.acoes .voltar { padding: 10px 14px; }
+[hidden] { display: none !important; }

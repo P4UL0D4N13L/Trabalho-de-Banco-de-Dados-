@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Cadastro de financiamentos</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <a class="voltar" href="index.html">← Voltar ao início</a>
+
+    <h1>Cadastro de financiamentos</h1>
+
+    <p>
+      Preencha os dados do recurso financeiro.
+    </p>
+
+    <form id="formularioFinanciamento">
+      <label for="origem">Origem do recurso *</label>
+      <input
+        type="text"
+        id="origem"
+        name="origem"
+        placeholder="Nome da instituição ou fonte do recurso"
+        required
+      >
+
+      <label for="tipoFomento">Tipo de fomento *</label>
+      <input
+        type="text"
+        id="tipoFomento"
+        name="tipoFomento"
+        placeholder="Ex.: bolsa ou auxílio à pesquisa"
+        required
+      >
+
+      <label for="valorTotal">Valor total (R$) *</label>
+      <input
+        type="number"
+        id="valorTotal"
+        name="valorTotal"
+        min="0.01"
+        step="0.01"
+        placeholder="Ex.: 15000"
+        required
+      >
+
+      <label for="inicioVigencia">Início da vigência *</label>
+      <input
+        type="date"
+        id="inicioVigencia"
+        name="inicioVigencia"
+        required
+      >
+
+      <label for="fimVigencia">Fim da vigência *</label>
+      <input
+        type="date"
+        id="fimVigencia"
+        name="fimVigencia"
+        required
+      >
+
+      <label for="projetos">Projetos beneficiados</label>
+
+      <p id="ajudaProjetos">
+        A vinculação é opcional neste cadastro.
+        No Windows, segure Ctrl para selecionar mais de um projeto.
+      </p>
+
+      <select
+        id="projetos"
+        name="projetos"
+        multiple
+        size="3"
+        aria-describedby="ajudaProjetos"
+      >
+      </select>
+
+      <p>* Campos obrigatórios.</p>
+
+      <button type="submit" disabled>Salvar cadastro</button>
+    </form>
+    <p><a class="voltar" href="consultas.html?tipo=financiamentos">Consultar e gerenciar registros</a></p>
+
+    <p id="mensagem" class="mensagem" role="status"></p>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

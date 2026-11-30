@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consultar e gerenciar registros</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="consultas.js" defer></script>
+</head>
+<body>
+  <main class="painel-consulta">
+    <a class="voltar" href="index.html">← Voltar ao início</a>
+    <h1>Consultar e gerenciar registros</h1>
+    <p>Selecione o tipo de cadastro para visualizar os dados armazenados no MySQL.</p>
+    <label for="categoria">Tipo de cadastro</label>
+    <select id="categoria">
+      <option value="projetos">Projetos</option>
+      <option value="participantes">Participantes</option>
+      <option value="producoes">Produções acadêmicas</option>
+      <option value="financiamentos">Financiamentos</option>
+      <option value="solicitacoes">Solicitações de financiamento</option>
+    </select>
+    <label for="busca">Pesquisar registros</label>
+    <input id="busca" type="search" placeholder="Digite um nome, título, código ou outro dado">
+    <button id="atualizar" type="button">Atualizar consulta</button>
+    <p><a id="novo" href="projetos.html">Cadastrar novo registro</a></p>
+    <p id="mensagemConsulta" class="mensagem" role="status" aria-live="polite"></p>
+    <p id="contagem" aria-live="polite"></p>
+    <section id="registros" aria-label="Registros cadastrados"></section>
+  </main>
+</body>
+</html>

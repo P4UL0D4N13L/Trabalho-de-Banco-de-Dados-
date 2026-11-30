@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Cadastro de produções</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <a class="voltar" href="index.html">← Voltar ao início</a>
+
+    <h1>Cadastro de produções</h1>
+
+    <p>
+      Preencha os dados da produção acadêmica.
+    </p>
+
+    <form id="formularioProducao">
+      <label for="titulo">Título da produção *</label>
+      <input type="text" id="titulo" name="titulo" required>
+
+      <label for="tipoMaterial">Tipo de material *</label>
+      <input
+        type="text"
+        id="tipoMaterial"
+        name="tipoMaterial"
+        placeholder="Ex.: artigo ou relatório"
+        required
+      >
+
+      <label for="anoPublicacao">Ano de publicação *</label>
+      <input
+        type="number"
+        id="anoPublicacao"
+        name="anoPublicacao"
+        min="1"
+        step="1"
+        placeholder="Ex.: 2026"
+        required
+      >
+
+      <label for="meioDivulgacao">Meio de divulgação *</label>
+      <input
+        type="text"
+        id="meioDivulgacao"
+        name="meioDivulgacao"
+        placeholder="Ex.: revista ou congresso"
+        required
+      >
+
+      <label for="projeto">Projeto de origem *</label>
+      <select id="projeto" name="projeto" required>
+        <option value="">Selecione um projeto</option>
+      </select>
+
+      <label for="autores">Autores *</label>
+
+      <p id="ajudaAutores">
+        Selecione pelo menos um autor.
+        No Windows, segure Ctrl para selecionar mais de uma pessoa.
+      </p>
+
+      <select
+        id="autores"
+        name="autores"
+        multiple
+        size="3"
+        aria-describedby="ajudaAutores"
+        required
+      >
+      </select>
+
+      <p>* Campos obrigatórios.</p>
+
+      <button type="submit" disabled>Salvar cadastro</button>
+    </form>
+    <p><a class="voltar" href="consultas.html?tipo=producoes">Consultar e gerenciar registros</a></p>
+
+    <p id="mensagem" class="mensagem" role="status"></p>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Solicitação de financiamento</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <a class="voltar" href="index.html">← Voltar ao início</a>
+
+    <h1>Solicitação de financiamento</h1>
+
+    <p>
+      Preencha os dados do pedido de recursos.
+    </p>
+
+    <form id="formularioSolicitacao">
+      <label for="projeto">Projeto *</label>
+      <select id="projeto" name="projeto" required>
+        <option value="">Selecione um projeto</option>
+      </select>
+
+      <label for="orgaoSolicitado">Órgão ao qual o pedido se destina *</label>
+      <input
+        type="text"
+        id="orgaoSolicitado"
+        name="orgaoSolicitado"
+        placeholder="Nome da instituição"
+        required
+      >
+
+      <label for="valorSolicitado">Valor solicitado (R$) *</label>
+      <input
+        type="number"
+        id="valorSolicitado"
+        name="valorSolicitado"
+        min="0.01"
+        step="0.01"
+        placeholder="Ex.: 5000"
+        required
+      >
+
+      <label for="dataPedido">Data do pedido *</label>
+      <input
+        type="date"
+        id="dataPedido"
+        name="dataPedido"
+        required
+      >
+
+      <label for="status">Status da solicitação *</label>
+      <select id="status" name="status" required disabled>
+        <option value="PENDENTE">Pendente</option>
+        <option value="APROVADA">Aprovada</option>
+        <option value="REJEITADA">Rejeitada</option>
+      </select>
+      <p>Novas solicitações começam como Pendente. Altere o status pela consulta.</p>
+
+      <p>* Campos obrigatórios.</p>
+
+      <button type="submit" disabled>Salvar solicitação</button>
+    </form>
+    <p><a class="voltar" href="consultas.html?tipo=solicitacoes">Consultar e gerenciar registros</a></p>
+
+    <p id="mensagem" class="mensagem" role="status"></p>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
